@@ -1,0 +1,65 @@
+{
+  "manufacturer": "RB Motors",
+  "production_city": "Уфа",
+  "locale": "ru-RU",
+  "checked_on": "2026-12-17",
+  "source_url": "https://rbmotors.ru/models",
+  "purchase_url": "https://rbmotors.ru/before-purchase",
+  "models": [
+    {
+      "slug": "athlete",
+      "name": "АТЛЕТ",
+      "en": "ATHLETE",
+      "transmission": "4-ступенчатая АКПП",
+      "tires": "1100×500 R20",
+      "dimensions_mm": {
+        "length": 3150,
+        "width": 1980,
+        "height": 2050
+      },
+      "suspension": "Рессорная спереди и сзади",
+      "use": "Когда важны проверенная серийная конструкция и доступная цена в линейке.",
+      "official_url": "https://rbmotors.ru/models/athlete",
+      "configurator_url": "https://config-athlete.rbmotors.ru/",
+      "image_url": "https://rbmotors.ru/media/responsive/site/athlete-woodland-hero-v1-1024.webp",
+      "image_alt": "АТЛЕТ в камуфляжной окраске, вид спереди в три четверти"
+    },
+    {
+      "slug": "athlete-neo",
+      "name": "АТЛЕТ НЕО",
+      "en": "ATHLETE NEO",
+      "transmission": "4-ступенчатая АКПП",
+      "tires": "Багира 1200×530 R20",
+      "dimensions_mm": {
+        "length": 3150,
+        "width": 2000,
+        "height": 2150
+      },
+      "suspension": "Передняя рессорная, задняя гибридная",
+      "use": "Когда на длинном маршруте важнее более мягкий ход по неровностям.",
+      "official_url": "https://rbmotors.ru/models/athlete-neo",
+      "configurator_url": "https://config-neo.rbmotors.ru/",
+      "image_url": "https://rbmotors.ru/media/responsive/site/athlete-neo-lineup-river-light-v1-1024.webp",
+      "image_alt": "АТЛЕТ НЕО на галечном берегу, вид спереди в три четверти"
+    },
+    {
+      "slug": "joker",
+      "name": "ДЖОКЕР",
+      "en": "JOKER",
+      "transmission": "5-ступенчатая АКПП",
+      "tires": "Багира 1200×600 R21",
+      "dimensions_mm": {
+        "length": 3450,
+        "width": 2100,
+        "height": 2200
+      },
+      "suspension": "Длинноходная 4-Link",
+      "published_engine_power_hp": 150,
+      "use": "Когда нужна самая мощная модель линейки и есть место для более широкой машины.",
+      "official_url": "https://rbmotors.ru/models/joker",
+      "configurator_url": "https://config-joker.rbmotors.ru/",
+      "image_url": "https://rbmotors.ru/media/responsive/home/joker-03-front-overall-46917b13b0-960.webp",
+      "image_alt": "ДЖОКЕР в производственном помещении RB Motors"
+    }
+  ]
+}
